@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{SEO_TITLE}}</title>
+    <meta name="description" content="{{SEO_DESCRIPTION}}">
+    <meta name="keywords" content="{{SEO_KEYWORDS}}">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="{{SEO_TITLE}}">
+    <meta property="og:description" content="{{SEO_DESCRIPTION}}">
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="{{OG_URL}}">
+    <meta property="og:image" content="{{OG_IMAGE}}">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Security -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https://images.unsplash.com https://via.placeholder.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://api.emailjs.com; frame-src https://www.google.com;">
+
+    <link rel="icon" type="image/png" href="{{RELATIVE_PATH}}assets/stc-logos/favicon.png">
+
+    <!-- External libs — same order as index.html -->
+    <link rel="stylesheet" href="{{RELATIVE_PATH}}css/tailwind.output.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- All styling lives in style.css — no inline styles -->
+    <link rel="stylesheet" href="{{RELATIVE_PATH}}css/style.css">
+    <!-- Structured Data: replaced by incremental-build.js -->
+    {{JSONLD_PRODUCT}}
+    <!-- BreadcrumbList schema: replaced by incremental-build.js -->
+    {{JSONLD_BREADCRUMB}}
+    <!-- Search root: lets global-search.js resolve search-index.json from any depth -->
+    <meta name="site-root" content="{{RELATIVE_PATH}}">
+</head>
+
+<body class="bg-white min-h-screen flex flex-col">
+
+    <!-- UI Overlays -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- COMPONENT: HEADER -->
+    <!-- /COMPONENT: HEADER -->
+
+    <main class="flex-grow pt-32 pb-20 px-4 sm:px-6 lg:px-8 w-full max-w-7xl mx-auto">
+
+        <!-- Breadcrumbs -->
+        <nav aria-label="breadcrumb"
+            class="flex items-center flex-wrap gap-1 mb-8 text-sm text-gray-400 uppercase tracking-wider">
+            <a href="{{RELATIVE_PATH}}index.html" class="breadcrumb-item hover:text-black transition-colors">Home</a>
+            <span class="breadcrumb-separator mx-1">/</span>
+            <a href="{{RELATIVE_PATH}}generated-site/products.html"
+                class="breadcrumb-item hover:text-black transition-colors">Products</a>
+            {{BREADCRUMB_TRAIL}}
+        </nav>
+
+        <!-- Product Hero Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+
+            <!-- Left: Product Gallery (Phase 8) -->
+            <div class="relative group">
+                {{GALLERY_IMAGES}}
+            </div>
+
+            <!-- Right: Product Details -->
+            <div class="flex flex-col justify-center">
+                <p class="text-[10px] font-black uppercase tracking-widest text-gray-400 mb-2">{{CATEGORY_DISPLAY_NAME}}
+                </p>
+                <h1 id="product-title-display" class="text-4xl sm:text-5xl font-medium tracking-tight text-black mb-4">
+                    {{PRODUCT_NAME}}</h1>
+
+                <div class="relative mb-8">
+                    <p class="text-gray-600 leading-relaxed line-clamp-2" id="short-desc-text">{{SHORT_DESCRIPTION}}</p>
+                    <button onclick="openDescriptionModal()"
+                        class="text-xs font-bold uppercase tracking-widest text-black mt-2 hover:text-gray-600 transition-colors">
+                        Read More
+                    </button>
+                </div>
+
+                <!-- Price + CTA Box -->
+                <div class="bg-gray-50 border border-gray-100 rounded-xl p-6 max-w-md">
+                    <div class="mb-5" id="quote-card-display">
+                        <span id="quote-card-label"
+                            class="block text-[10px] font-black uppercase tracking-widest text-gray-400 mb-1">Price</span>
+                        <div id="quote-card-value" class="text-lg font-bold text-gray-900">{{FORMATTED_PRICE}}</div>
+                    </div>
+                    <!-- Add to Quote Cart button (Phase 12) -->
+                    <button id="add-to-cart-btn" data-product-id="{{PRODUCT_ID}}" data-product-name="{{PRODUCT_NAME}}"
+                        data-brand="{{BRAND}}" data-category="{{CATEGORY_DISPLAY_NAME}}"
+                        data-image-url="{{HERO_IMAGE_PATH}}" aria-pressed="false">
+                        Add to Quote Cart
+                    </button>
+                    <!-- Legacy single-product request (kept for quick inquiries) -->
+                    <button onclick="openQuoteModal('Quote Request')"
+                        class="block w-full border border-gray-200 text-gray-600 text-center text-xs font-bold uppercase tracking-wider py-3 px-4 rounded-full hover:bg-gray-50 hover:border-gray-400 transition-colors"
+                        data-magnetic>
+                        Request Quote (Single)
+                    </button>
+                </div>
+
+                <!-- Anchor to specs -->
+                <div class="mt-8">
+                    <a href="#overview"
+                        class="inline-flex items-center text-xs font-bold text-gray-400 hover:text-black uppercase tracking-widest transition-colors group">
+                        View Technical Specifications
+                        <i class="fas fa-arrow-down ml-2 transform group-hover:translate-y-1 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div id="overview" class="border-b border-gray-100 mb-8">
+            <div class="flex space-x-2 overflow-x-auto no-scrollbar">
+                {{TAB_BUTTONS}}
+            </div>
+        </div>
+
+        <!-- Tab Content — controlled by ui-interactions.js -->
+        <div class="mb-20">
+            {{TAB_CONTENT_SECTIONS}}
+        </div>
+
+        <!-- CTA Banner -->
+        <div class="bg-gray-50 rounded-2xl p-10 sm:p-16 text-center mb-16">
+            <h3 class="text-xl sm:text-2xl font-medium tracking-tight text-gray-900 mb-2">Have a question?</h3>
+            <p class="text-gray-500 mb-8">
+                Need help selecting the right
+                <span class="font-bold text-gray-900">{{PRODUCT_NAME}}</span>?
+            </p>
+            <button onclick="openQuoteModal('General Inquiry')"
+                class="inline-flex items-center text-xs font-bold text-black uppercase tracking-widest hover:text-gray-500 transition-colors">
+                Get in touch
+                <i class="fas fa-arrow-right ml-2"></i>
+            </button>
+        </div>
+
+    </main>
+
+    <!-- COMPONENT: FOOTER -->
+    <!-- /COMPONENT: FOOTER -->
+
+    <!-- Quote Modal -->
+    <div id="quote-modal" class="hidden fixed inset-0 z-[100] items-center justify-center">
+        <!-- Backdrop -->
+        <div id="modal-backdrop" class="absolute inset-0 bg-black/60 transition-opacity duration-300 backdrop-blur-sm"
+            onclick="closeQuoteModal()"></div>
+
+        <!-- Content -->
+        <div id="modal-content"
+            class="relative bg-white w-full max-w-lg mx-4 rounded-2xl shadow-2xl transform transition-all duration-300 p-6 md:p-8 overflow-y-auto max-h-[90vh]">
+            <button onclick="closeQuoteModal()"
+                class="absolute top-4 right-4 text-gray-400 hover:text-black transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+
+            <h3 class="text-2xl font-bold mb-6 text-gray-900">Request a Quote</h3>
+
+            <form id="quote-form" class="space-y-4" onsubmit="submitQuote(event)" novalidate>
+                <div class="form-group">
+                    <label class="form-label" for="modal-product-name">Product</label>
+                    <input type="text" id="modal-product-name" class="form-input" placeholder="Product Name">
+                </div>
+
+                <div id="modal-variant-container" class="bg-blue-50 border border-blue-100 rounded-lg p-3 hidden">
+                    <label class="block text-[10px] font-bold uppercase tracking-widest text-blue-500 mb-1">Selected
+                        Configuration</label>
+                    <input type="text" id="modal-selected-variant"
+                        class="w-full bg-transparent border-b border-blue-200 text-sm font-bold text-blue-900 focus:outline-none focus:border-blue-500 placeholder-blue-300 pb-1"
+                        placeholder="Configuration details">
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="form-group">
+                        <label class="form-label" for="quote-name">Name <span class="req">*</span></label>
+                        <input type="text" id="quote-name" class="form-input" placeholder="Your Name"
+                            autocomplete="name">
+                        <span class="field-error" id="err-quote-name">Please enter your name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="quote-mobile">Mobile <span class="req">*</span></label>
+                        <input type="tel" id="quote-mobile" class="form-input" placeholder="+91 XXXXX XXXXX"
+                            autocomplete="tel">
+                        <span class="field-error" id="err-quote-mobile">Enter a valid phone number (10–20
+                            digits).</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="quote-email">Email <span class="req">*</span></label>
+                    <input type="email" id="quote-email" class="form-input" placeholder="your@email.com"
+                        autocomplete="email">
+                    <span class="field-error" id="err-quote-email">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="modal-description">Message <span
+                            class="text-gray-400 normal-case font-normal ml-1">(Optional)</span></label>
+                    <textarea id="modal-description" rows="3" class="form-input"
+                        placeholder="I am interested in this product. Please provide more details about pricing, availability, and technical specifications."></textarea>
+                </div>
+
+                <div id="quoteFormAlert" class="form-alert" role="alert"></div>
+
+                <!-- Privacy consent checkbox -->
+                <div class="consent-group" id="consent-group-quote">
+                    <input type="checkbox" id="quoteConsent" class="consent-checkbox">
+                    <label for="quoteConsent" class="consent-label">
+                        I have read and agree to the
+                        <a href="{{RELATIVE_PATH}}pages/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+                        and
+                        <a href="{{RELATIVE_PATH}}pages/terms.html" target="_blank" rel="noopener">Terms &amp;
+                            Conditions</a>.
+                        <span class="req">*</span>
+                    </label>
+                </div>
+                <p class="consent-error" id="err-quoteConsent">You must agree before submitting.</p>
+
+                <button type="submit" id="submit-quote-btn"
+                    class="w-full bg-black text-white font-bold uppercase tracking-widest text-xs py-4 rounded-xl hover:bg-gray-800 transition-colors mt-2 shadow-lg hover:shadow-xl transform active:scale-[0.98]">
+                    Send Request
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Popup Modal -->
+    <div id="success-popup" class="hidden fixed inset-0 z-[110] items-center justify-center">
+        <!-- Backdrop -->
+        <div class="absolute inset-0 bg-black/60 transition-opacity duration-300 backdrop-blur-sm"
+            onclick="closeSuccessPopup()"></div>
+
+        <!-- Content -->
+        <div
+            class="relative bg-white w-full max-w-sm mx-4 rounded-2xl shadow-2xl transform transition-all duration-300 p-8 text-center flex flex-col items-center">
+            <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-5 shadow-inner">
+                <i class="fas fa-check text-2xl text-green-500"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2 text-gray-900">Thank You!</h3>
+            <p class="text-sm text-gray-600 mb-8">Your request has been successfully submitted. Our team will contact
+                you shortly.</p>
+            <button onclick="closeSuccessPopup()"
+                class="w-full bg-black text-white font-bold uppercase tracking-widest text-xs py-4 rounded-xl hover:bg-gray-800 transition-colors shadow-lg hover:shadow-xl transform active:scale-[0.98]">
+                Done
+            </button>
+        </div>
+    </div>
+
+    <!-- Description Modal -->
+    <div id="description-modal" class="hidden fixed inset-0 z-[100] items-center justify-center">
+        <div class="absolute inset-0 bg-black/60 transition-opacity duration-300 backdrop-blur-sm"
+            onclick="closeDescriptionModal()"></div>
+        <div
+            class="relative bg-white w-full max-w-2xl mx-4 rounded-2xl shadow-2xl transform transition-all duration-300 p-8 overflow-y-auto max-h-[80vh]">
+            <button onclick="closeDescriptionModal()"
+                class="absolute top-4 right-4 text-gray-400 hover:text-black transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-medium tracking-tight text-gray-900 mb-6">Product Description</h3>
+            <div class="prose prose-sm max-w-none text-gray-600">
+                {{SHORT_DESCRIPTION}}
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{RELATIVE_PATH}}js/ui-interactions.js"></script>
+    <script src="{{RELATIVE_PATH}}js/animations.js"></script>
+    <!-- Product Logic (Modal & Firebase) -->
+    <script type="module" src="{{RELATIVE_PATH}}js/products.js"></script>
+    <!-- Phase 12: Quote Cart + Global Search -->
+    <script src="{{RELATIVE_PATH}}js/fuse.min.js"></script>
+    <script type="module" src="{{RELATIVE_PATH}}js/cart-logic.js"></script>
+    <script type="module" src="{{RELATIVE_PATH}}js/global-search.js"></script>
+    <script>
+        function toggleMobileSubmenu(id) {
+            const el = document.getElementById(id);
+            el.classList.toggle('active');
+        }
+
+        // Description Modal Logic
+        function openDescriptionModal() {
+            const modal = document.getElementById('description-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeDescriptionModal() {
+            const modal = document.getElementById('description-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+{
+    "name": "stc-portfolio",
+    "version": "1.0.0",
+    "description": "STC Portfolio Website - Product catalog generator",
+    "main": "index.html",
+    "scripts": {
+        "generate": "node scripts/generate.js",
+        "build": "node scripts/build.js",
+        "full-build": "node scripts/generate.js && node scripts/build.js",
+        "incremental": "node scripts/incremental-build.js",
+        "incremental:force": "node scripts/incremental-build.js --force",
+        "sitemap": "node scripts/sitemap-generator.js",
+        "images": "node scripts/image-optimizer.js",
+        "images:watch": "node scripts/image-optimizer.js --watch",
+        "images:force": "node scripts/image-optimizer.js --force",
+        "seo:faq": "node scripts/seo-optimizer.js",
+        "search:index": "node scripts/search-index-generator.js",
+        "watch": "node scripts/watch.js",
+        "clean": "node -e \"const fs=require('fs');const p=require('path');const o=p.resolve(__dirname,'generated-site');['brands'].forEach(d=>{const f=p.join(o,d);if(fs.existsSync(f)){fs.rmSync(f,{recursive:true});console.log('Cleaned:',d)}});const ph=p.join(o,'products.html');if(fs.existsSync(ph)){fs.unlinkSync(ph);console.log('Cleaned: products.html')}\"",
+        "tw:build": "npx @tailwindcss/cli -i ./css/tailwind.css -o ./css/tailwind.output.css",
+        "tw:watch": "npx @tailwindcss/cli -i ./css/tailwind.css -o ./css/tailwind.output.css --watch",
+        "dev": "npx http-server -p 8080",
+        "release:full": "npm run full-build && npm run tw:build && npm run seo:faq && npm run search:index && npm run sitemap",
+        "release:incremental": "npm run incremental && npm run build && npm run tw:build && npm run seo:faq && npm run search:index && npm run sitemap"
+    },
+    "keywords": [
+        "portfolio",
+        "products",
+        "static-site-generator"
+    ],
+    "author": "STC",
+    "license": "ISC",
+    "dependencies": {
+        "@tailwindcss/node": "^4.2.1",
+        "chokidar": "^5.0.0",
+        "marked": "^11.0.0",
+        "sharp": "^0.34.5",
+        "xlsx": "^0.18.5"
+    },
+    "devDependencies": {
+        "@tailwindcss/cli": "^4.2.1",
+        "http-server": "^14.1.1",
+        "tailwindcss": "^4.2.1"
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "_comment": "FAQ config for homepage FAQPage JSON-LD schema. Edit this file to update the FAQ rich snippet. Question/Answer pairs are mapped 1-to-1 to Schema.org/Question entities.",
+    "faqs": [
+        {
+            "question": "What products does Subodh Trading Company supply?",
+            "answer": "Subodh Trading Company (STC) supplies a comprehensive range of laboratory consumables including Chromatography Columns (HPLC, GC, Ion), Lab Equipment (centrifuges, ovens, pH meters), Certified Reference Materials (CRM), Vials & Glassware, Syringe Filters, and Pipetting solutions from leading brands such as Thermo Scientific, LGC Standards, Orochem, Trajan, and SGE."
+        },
+        {
+            "question": "How can I request a quote for a product?",
+            "answer": "You can request a quote directly from any product page by clicking the 'Request Quote' button. Fill in your name, email, and mobile number, then submit. Our team will get back to you within 1 business day with pricing and availability details."
+        },
+        {
+            "question": "Which brands does STC distribute in India?",
+            "answer": "STC is an authorized distribution partner for Thermo Scientific, LGC Standards (VCERT), Orochem Technologies, Trajan Scientific, SGE Analytical, Aczet, Athena, Axibio, Cole-Parmer, and Lab India, among others."
+        },
+        {
+            "question": "What is the minimum order quantity?",
+            "answer": "Minimum order quantities vary by product and brand. Please use the 'Request Quote' feature on any product page or contact us at sales@subodhtrading.com for specific MOQ details for your required item."
+        },
+        {
+            "question": "Does STC provide technical support for the instruments they sell?",
+            "answer": "Yes. STC offers technical consultancy, on-site training (LCMS, GCMS), and responsive after-sales support across India. Our team comprises trained application scientists who can assist with instrument setup, method development, and troubleshooting."
+        },
+        {
+            "question": "Where is Subodh Trading Company located?",
+            "answer": "Our registered office is at Flat No. C/6, 'Moraya Emerald', Pune – 411041, Maharashtra, India. You can reach us at +91 7767922117 or +91 7767922118, or by email at sales@subodhtrading.com."
+        }
+    ]
+}

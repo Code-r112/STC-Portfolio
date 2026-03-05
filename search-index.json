@@ -1,0 +1,872 @@
+[
+  {
+    "id": "page_home",
+    "type": "Pages",
+    "title": "STC - Precision Trading Solutions",
+    "desc": "Subodh Trading Company - Trusted supplier of Chromatography Columns, Consumables, and Certified Reference Materials.",
+    "url": "index.html",
+    "icon": "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
+    "tag": "Main"
+  },
+  {
+    "id": "page_0",
+    "type": "Blogs",
+    "title": "Optimizing GCMS Parameters | STC Blog",
+    "desc": "A comprehensive guide to tuning inlet temperature and split ratios for maximum sensitivity in GCMS analysis.",
+    "url": "pages/blog-post-1.html",
+    "icon": "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8z",
+    "tag": "Article"
+  },
+  {
+    "id": "page_1",
+    "type": "Blogs",
+    "title": "Blog & Insights | STC",
+    "desc": "Latest updates, technical articles, and industry insights from STC.",
+    "url": "pages/blog.html",
+    "icon": "M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8z",
+    "tag": "Article"
+  },
+  {
+    "id": "page_2",
+    "type": "Services",
+    "title": "Consultancy Services | STC",
+    "desc": "",
+    "url": "pages/consultancy.html",
+    "icon": "M12 2v20 M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6",
+    "tag": "Training"
+  },
+  {
+    "id": "page_3",
+    "type": "Services",
+    "title": "GCMS Training | STC",
+    "desc": "Professional Hands-on Training for Gas Chromatography Mass Spectrometry (GCMS).",
+    "url": "pages/gcms.html",
+    "icon": "M12 2v20 M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6",
+    "tag": "Training"
+  },
+  {
+    "id": "page_4",
+    "type": "Services",
+    "title": "LCMS Training | STC",
+    "desc": "",
+    "url": "pages/lcms.html",
+    "icon": "M12 2v20 M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6",
+    "tag": "Training"
+  },
+  {
+    "id": "page_5",
+    "type": "Pages",
+    "title": "Privacy Policy",
+    "desc": "Read the Privacy Policy of Subodh Trading Company (STC). Learn how we collect, use, and protect your personal data.",
+    "url": "pages/privacy.html",
+    "icon": "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
+    "tag": "Page"
+  },
+  {
+    "id": "page_6",
+    "type": "Pages",
+    "title": "Resources & Downloads | STC",
+    "desc": "",
+    "url": "pages/resources.html",
+    "icon": "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
+    "tag": "Page"
+  },
+  {
+    "id": "page_7",
+    "type": "Pages",
+    "title": "Terms &amp; Conditions",
+    "desc": "Read the Terms and Conditions governing your use of the Subodh Trading Company website and services.",
+    "url": "pages/terms.html",
+    "icon": "M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",
+    "tag": "Page"
+  },
+  {
+    "id": "PROD-0001",
+    "type": "Products",
+    "title": "TechNova Apex Pro 15",
+    "desc": "High-performance gaming laptop with RTX 4070 TechNova, Gaming Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/gaming-laptops/products/technova-apex-pro-15.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0001/images/products/tn-gl-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0002",
+    "type": "Products",
+    "title": "TechNova Apex Pro 17",
+    "desc": "17-inch gaming powerhouse with RTX 4080 TechNova, Gaming Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/gaming-laptops/products/technova-apex-pro-17.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0002/images/products/tn-gl-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0003",
+    "type": "Products",
+    "title": "TechNova Apex Elite 15",
+    "desc": "Elite gaming laptop with RTX 4090 and 240Hz display TechNova, Gaming Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/gaming-laptops/products/technova-apex-elite-15.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0003/images/products/tn-gl-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0004",
+    "type": "Products",
+    "title": "TechNova Apex Lite 14",
+    "desc": "Budget-friendly gaming laptop with RTX 3060 TechNova, Gaming Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/gaming-laptops/products/technova-apex-lite-14.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0004/images/products/tn-gl-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0005",
+    "type": "Products",
+    "title": "TechNova ProBook 14",
+    "desc": "Slim business laptop with all-day battery life TechNova, Business Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/business-laptops/products/technova-probook-14.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0005/images/products/tn-bl-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0006",
+    "type": "Products",
+    "title": "TechNova ProBook 16",
+    "desc": "Large-screen business laptop with Intel Core i7 TechNova, Business Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/business-laptops/products/technova-probook-16.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0006/images/products/tn-bl-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0007",
+    "type": "Products",
+    "title": "TechNova ProBook Touch 14",
+    "desc": "Business laptop with touchscreen and stylus TechNova, Business Laptops, TechNova",
+    "url": "generated-site/brands/technova/laptops/business-laptops/products/technova-probook-touch-14.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0007/images/products/tn-bl-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0008",
+    "type": "Products",
+    "title": "TechNova Slim 13",
+    "desc": "Ultra-thin 13-inch laptop weighing just 1.1kg TechNova, Ultrabooks, TechNova",
+    "url": "generated-site/brands/technova/laptops/ultrabooks/products/technova-slim-13.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0008/images/products/tn-ub-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0009",
+    "type": "Products",
+    "title": "TechNova Slim 15",
+    "desc": "Lightweight 15-inch ultrabook with OLED display TechNova, Ultrabooks, TechNova",
+    "url": "generated-site/brands/technova/laptops/ultrabooks/products/technova-slim-15.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0009/images/products/tn-ub-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0010",
+    "type": "Products",
+    "title": "TechNova View 27 QHD",
+    "desc": "27-inch 165Hz QHD gaming monitor TechNova, Gaming Monitors, TechNova",
+    "url": "generated-site/brands/technova/monitors/gaming-monitors/products/technova-view-27-qhd.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0010/images/products/tn-gm-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0011",
+    "type": "Products",
+    "title": "TechNova View 32 4K",
+    "desc": "32-inch 4K 144Hz gaming monitor TechNova, Gaming Monitors, TechNova",
+    "url": "generated-site/brands/technova/monitors/gaming-monitors/products/technova-view-32-4k.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0011/images/products/tn-gm-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0012",
+    "type": "Products",
+    "title": "TechNova View 24 FHD",
+    "desc": "24-inch 240Hz Full HD esports monitor TechNova, Gaming Monitors, TechNova",
+    "url": "generated-site/brands/technova/monitors/gaming-monitors/products/technova-view-24-fhd.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0012/images/products/tn-gm-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0013",
+    "type": "Products",
+    "title": "TechNova ProDisplay 27",
+    "desc": "Color-accurate 27-inch IPS display for creatives TechNova, Professional Monitors, TechNova",
+    "url": "generated-site/brands/technova/monitors/professional-monitors/products/technova-prodisplay-27.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0013/images/products/tn-pm-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0014",
+    "type": "Products",
+    "title": "TechNova ProDisplay 32 4K",
+    "desc": "32-inch 4K professional color grading monitor TechNova, Professional Monitors, TechNova",
+    "url": "generated-site/brands/technova/monitors/professional-monitors/products/technova-prodisplay-32-4k.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "TechNova",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0014/images/products/tn-pm-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0015",
+    "type": "Products",
+    "title": "SoundWave Studio Pro",
+    "desc": "Premium over-ear headphones with ANC SoundWave, Over-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/over-ear/products/soundwave-studio-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0015/images/products/sw-oe-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0016",
+    "type": "Products",
+    "title": "SoundWave Bass Elite",
+    "desc": "Deep bass over-ear headphones SoundWave, Over-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/over-ear/products/soundwave-bass-elite.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0016/images/products/sw-oe-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0017",
+    "type": "Products",
+    "title": "SoundWave Clarity 500",
+    "desc": "Balanced sound signature for audiophiles SoundWave, Over-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/over-ear/products/soundwave-clarity-500.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0017/images/products/sw-oe-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0018",
+    "type": "Products",
+    "title": "SoundWave Kids Comfort",
+    "desc": "Volume-limiting headphones for children SoundWave, Over-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/over-ear/products/soundwave-kids-comfort.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0018/images/products/sw-oe-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0019",
+    "type": "Products",
+    "title": "SoundWave Buds Pro",
+    "desc": "True wireless earbuds with ANC SoundWave, In-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/in-ear/products/soundwave-buds-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0019/images/products/sw-ie-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0020",
+    "type": "Products",
+    "title": "SoundWave Buds Lite",
+    "desc": "Affordable true wireless earbuds SoundWave, In-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/in-ear/products/soundwave-buds-lite.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0020/images/products/sw-ie-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0021",
+    "type": "Products",
+    "title": "SoundWave Sport Buds",
+    "desc": "Water-resistant sports earbuds SoundWave, In-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/in-ear/products/soundwave-sport-buds.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0021/images/products/sw-ie-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0022",
+    "type": "Products",
+    "title": "SoundWave Buds Ultra",
+    "desc": "Premium earbuds with spatial audio SoundWave, In-Ear, SoundWave",
+    "url": "generated-site/brands/soundwave/headphones/in-ear/products/soundwave-buds-ultra.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0022/images/products/sw-ie-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0023",
+    "type": "Products",
+    "title": "SoundWave Boom Mini",
+    "desc": "Compact waterproof Bluetooth speaker SoundWave, Portable Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/portable-speakers/products/soundwave-boom-mini.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0023/images/products/sw-ps-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0024",
+    "type": "Products",
+    "title": "SoundWave Boom Max",
+    "desc": "Powerful portable speaker with 24hr battery SoundWave, Portable Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/portable-speakers/products/soundwave-boom-max.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0024/images/products/sw-ps-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0025",
+    "type": "Products",
+    "title": "SoundWave Party 360",
+    "desc": "360-degree sound portable party speaker SoundWave, Portable Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/portable-speakers/products/soundwave-party-360.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0025/images/products/sw-ps-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0026",
+    "type": "Products",
+    "title": "SoundWave Home 2.1",
+    "desc": "2.1 channel home audio system SoundWave, Home Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/home-speakers/products/soundwave-home-21.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0026/images/products/sw-hs-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0027",
+    "type": "Products",
+    "title": "SoundWave Shelf Speaker",
+    "desc": "Compact bookshelf speaker pair SoundWave, Home Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/home-speakers/products/soundwave-shelf-speaker.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0027/images/products/sw-hs-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0028",
+    "type": "Products",
+    "title": "SoundWave Smart Speaker",
+    "desc": "Voice-controlled smart home speaker SoundWave, Home Speakers, SoundWave",
+    "url": "generated-site/brands/soundwave/speakers/home-speakers/products/soundwave-smart-speaker.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "SoundWave",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0028/images/products/sw-hs-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0029",
+    "type": "Products",
+    "title": "FitLife Watch Pro",
+    "desc": "Advanced smartwatch with health monitoring FitLife, Smartwatches, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/smartwatches/products/fitlife-watch-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0029/images/products/fl-sw-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0030",
+    "type": "Products",
+    "title": "FitLife Watch SE",
+    "desc": "Essential smartwatch for everyday fitness FitLife, Smartwatches, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/smartwatches/products/fitlife-watch-se.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0030/images/products/fl-sw-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0031",
+    "type": "Products",
+    "title": "FitLife Watch Ultra",
+    "desc": "Premium sports smartwatch with GPS FitLife, Smartwatches, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/smartwatches/products/fitlife-watch-ultra.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0031/images/products/fl-sw-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0032",
+    "type": "Products",
+    "title": "FitLife Watch Kids",
+    "desc": "Kid-friendly smartwatch with location tracking FitLife, Smartwatches, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/smartwatches/products/fitlife-watch-kids.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0032/images/products/fl-sw-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0033",
+    "type": "Products",
+    "title": "FitLife Band 5",
+    "desc": "Slim fitness band with heart rate monitor FitLife, Activity Bands, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/activity-bands/products/fitlife-band-5.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0033/images/products/fl-ab-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0034",
+    "type": "Products",
+    "title": "FitLife Band 5 Pro",
+    "desc": "Advanced fitness band with SpO2 sensor FitLife, Activity Bands, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/activity-bands/products/fitlife-band-5-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0034/images/products/fl-ab-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0035",
+    "type": "Products",
+    "title": "FitLife Band Slim",
+    "desc": "Ultra-slim fitness tracker with 14-day battery FitLife, Activity Bands, FitLife",
+    "url": "generated-site/brands/fitlife/fitness-trackers/activity-bands/products/fitlife-band-slim.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0035/images/products/fl-ab-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0036",
+    "type": "Products",
+    "title": "FitLife Treadmill Pro",
+    "desc": "Foldable treadmill with 15 speed levels FitLife, Cardio, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/cardio/products/fitlife-treadmill-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0036/images/products/fl-cr-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0037",
+    "type": "Products",
+    "title": "FitLife Stationary Bike",
+    "desc": "Smart stationary bike with resistance control FitLife, Cardio, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/cardio/products/fitlife-stationary-bike.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0037/images/products/fl-cr-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0038",
+    "type": "Products",
+    "title": "FitLife Jump Rope Pro",
+    "desc": "Speed jump rope with digital counter FitLife, Cardio, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/cardio/products/fitlife-jump-rope-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0038/images/products/fl-cr-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0039",
+    "type": "Products",
+    "title": "FitLife Rowing Machine",
+    "desc": "Magnetic rowing machine with 8 resistance levels FitLife, Cardio, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/cardio/products/fitlife-rowing-machine.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0039/images/products/fl-cr-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0040",
+    "type": "Products",
+    "title": "FitLife Dumbbell Set",
+    "desc": "Adjustable dumbbell set 5-50 lbs FitLife, Strength Training, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/strength-training/products/fitlife-dumbbell-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0040/images/products/fl-st-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0041",
+    "type": "Products",
+    "title": "FitLife Resistance Bands",
+    "desc": "5-piece resistance band set with bag FitLife, Strength Training, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/strength-training/products/fitlife-resistance-bands.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0041/images/products/fl-st-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0042",
+    "type": "Products",
+    "title": "FitLife Pull-Up Bar",
+    "desc": "Doorframe pull-up bar with foam grips FitLife, Strength Training, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/strength-training/products/fitlife-pull-up-bar.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0042/images/products/fl-st-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0043",
+    "type": "Products",
+    "title": "FitLife Kettlebell 20lb",
+    "desc": "Cast iron kettlebell with vinyl coating FitLife, Strength Training, FitLife",
+    "url": "generated-site/brands/fitlife/exercise-equipment/strength-training/products/fitlife-kettlebell-20lb.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "FitLife",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0043/images/products/fl-st-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0044",
+    "type": "Products",
+    "title": "HomeStyle Coffee Master",
+    "desc": "12-cup programmable coffee maker HomeStyle, Appliances, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/appliances/products/homestyle-coffee-master.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0044/images/products/hs-ka-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0045",
+    "type": "Products",
+    "title": "HomeStyle Air Fryer XL",
+    "desc": "5.8 quart digital air fryer HomeStyle, Appliances, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/appliances/products/homestyle-air-fryer-xl.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0045/images/products/hs-ka-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0046",
+    "type": "Products",
+    "title": "HomeStyle Blender Pro",
+    "desc": "1000W high-speed blender HomeStyle, Appliances, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/appliances/products/homestyle-blender-pro.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0046/images/products/hs-ka-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0047",
+    "type": "Products",
+    "title": "HomeStyle Toaster Oven",
+    "desc": "12-in-1 digital toaster oven HomeStyle, Appliances, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/appliances/products/homestyle-toaster-oven.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0047/images/products/hs-ka-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0048",
+    "type": "Products",
+    "title": "HomeStyle Instant Pot 7-in-1",
+    "desc": "Multi-use pressure cooker and slow cooker HomeStyle, Appliances, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/appliances/products/homestyle-instant-pot-7-in-1.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0048/images/products/hs-ka-005-hero.jpg"
+  },
+  {
+    "id": "PROD-0049",
+    "type": "Products",
+    "title": "HomeStyle Non-Stick Set 10pc",
+    "desc": "10-piece non-stick cookware set HomeStyle, Cookware, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/cookware/products/homestyle-non-stick-set-10pc.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0049/images/products/hs-cw-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0050",
+    "type": "Products",
+    "title": "HomeStyle Cast Iron Skillet",
+    "desc": "Pre-seasoned 12-inch cast iron skillet HomeStyle, Cookware, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/cookware/products/homestyle-cast-iron-skillet.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0050/images/products/hs-cw-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0051",
+    "type": "Products",
+    "title": "HomeStyle Knife Set",
+    "desc": "Professional 15-piece knife block set HomeStyle, Cookware, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/cookware/products/homestyle-knife-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0051/images/products/hs-cw-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0052",
+    "type": "Products",
+    "title": "HomeStyle Dutch Oven 6qt",
+    "desc": "Enameled cast iron dutch oven HomeStyle, Cookware, HomeStyle",
+    "url": "generated-site/brands/homestyle/kitchen/cookware/products/homestyle-dutch-oven-6qt.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0052/images/products/hs-cw-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0053",
+    "type": "Products",
+    "title": "HomeStyle Smart Bulb Set",
+    "desc": "4-pack smart RGB LED bulbs HomeStyle, Lighting, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/lighting/products/homestyle-smart-bulb-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0053/images/products/hs-lg-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0054",
+    "type": "Products",
+    "title": "HomeStyle Floor Lamp",
+    "desc": "Modern floor lamp with USB charging HomeStyle, Lighting, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/lighting/products/homestyle-floor-lamp.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0054/images/products/hs-lg-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0055",
+    "type": "Products",
+    "title": "HomeStyle LED Strip 5m",
+    "desc": "Smart LED strip lights with remote HomeStyle, Lighting, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/lighting/products/homestyle-led-strip-5m.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0055/images/products/hs-lg-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0056",
+    "type": "Products",
+    "title": "HomeStyle Table Lamp",
+    "desc": "Minimalist wireless table lamp HomeStyle, Lighting, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/lighting/products/homestyle-table-lamp.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0056/images/products/hs-lg-004-hero.jpg"
+  },
+  {
+    "id": "PROD-0057",
+    "type": "Products",
+    "title": "HomeStyle Wall Clock",
+    "desc": "Silent minimalist wall clock 12-inch HomeStyle, Decor, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/decor/products/homestyle-wall-clock.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0057/images/products/hs-dc-001-hero.jpg"
+  },
+  {
+    "id": "PROD-0058",
+    "type": "Products",
+    "title": "HomeStyle Photo Frame Set",
+    "desc": "6-piece multi-size photo frame set HomeStyle, Decor, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/decor/products/homestyle-photo-frame-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0058/images/products/hs-dc-002-hero.jpg"
+  },
+  {
+    "id": "PROD-0059",
+    "type": "Products",
+    "title": "HomeStyle Canvas Art Set",
+    "desc": "3-piece abstract canvas wall art HomeStyle, Decor, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/decor/products/homestyle-canvas-art-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0059/images/products/hs-dc-003-hero.jpg"
+  },
+  {
+    "id": "PROD-0060",
+    "type": "Products",
+    "title": "HomeStyle Throw Pillow Set",
+    "desc": "4-pack decorative throw pillows HomeStyle, Decor, HomeStyle",
+    "url": "generated-site/brands/homestyle/living-room/decor/products/homestyle-throw-pillow-set.html",
+    "icon": "M22 12h-4l-3 9L9 3l-3 9H2",
+    "tag": "HomeStyle",
+    "imgUrl": "https://www.subodhtrading.com/generated-site/images/products/PROD-0060/images/products/hs-dc-004-hero.jpg"
+  },
+  {
+    "id": "brand_TechNova",
+    "type": "Brands",
+    "title": "TechNova",
+    "desc": "View all products from TechNova",
+    "url": "generated-site/brands/technova/index.html",
+    "icon": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z",
+    "tag": "Manufacturer"
+  },
+  {
+    "id": "brand_SoundWave",
+    "type": "Brands",
+    "title": "SoundWave",
+    "desc": "View all products from SoundWave",
+    "url": "generated-site/brands/soundwave/index.html",
+    "icon": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z",
+    "tag": "Manufacturer"
+  },
+  {
+    "id": "brand_FitLife",
+    "type": "Brands",
+    "title": "FitLife",
+    "desc": "View all products from FitLife",
+    "url": "generated-site/brands/fitlife/index.html",
+    "icon": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z",
+    "tag": "Manufacturer"
+  },
+  {
+    "id": "brand_HomeStyle",
+    "type": "Brands",
+    "title": "HomeStyle",
+    "desc": "View all products from HomeStyle",
+    "url": "generated-site/brands/homestyle/index.html",
+    "icon": "M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z",
+    "tag": "Manufacturer"
+  },
+  {
+    "id": "cat_{\"name\":\"Gaming Laptops\",\"path\":\"Laptops › Gaming Laptops\",\"slugPath\":\"laptops/gaming-laptops\"}",
+    "type": "Categories",
+    "title": "Gaming Laptops",
+    "desc": "Browse Laptops › Gaming Laptops",
+    "url": "generated-site/brands/all/laptops/gaming-laptops/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Business Laptops\",\"path\":\"Laptops › Business Laptops\",\"slugPath\":\"laptops/business-laptops\"}",
+    "type": "Categories",
+    "title": "Business Laptops",
+    "desc": "Browse Laptops › Business Laptops",
+    "url": "generated-site/brands/all/laptops/business-laptops/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Ultrabooks\",\"path\":\"Laptops › Ultrabooks\",\"slugPath\":\"laptops/ultrabooks\"}",
+    "type": "Categories",
+    "title": "Ultrabooks",
+    "desc": "Browse Laptops › Ultrabooks",
+    "url": "generated-site/brands/all/laptops/ultrabooks/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Gaming Monitors\",\"path\":\"Monitors › Gaming Monitors\",\"slugPath\":\"monitors/gaming-monitors\"}",
+    "type": "Categories",
+    "title": "Gaming Monitors",
+    "desc": "Browse Monitors › Gaming Monitors",
+    "url": "generated-site/brands/all/monitors/gaming-monitors/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Professional Monitors\",\"path\":\"Monitors › Professional Monitors\",\"slugPath\":\"monitors/professional-monitors\"}",
+    "type": "Categories",
+    "title": "Professional Monitors",
+    "desc": "Browse Monitors › Professional Monitors",
+    "url": "generated-site/brands/all/monitors/professional-monitors/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Over-Ear\",\"path\":\"Headphones › Over-Ear\",\"slugPath\":\"headphones/over-ear\"}",
+    "type": "Categories",
+    "title": "Over-Ear",
+    "desc": "Browse Headphones › Over-Ear",
+    "url": "generated-site/brands/all/headphones/over-ear/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"In-Ear\",\"path\":\"Headphones › In-Ear\",\"slugPath\":\"headphones/in-ear\"}",
+    "type": "Categories",
+    "title": "In-Ear",
+    "desc": "Browse Headphones › In-Ear",
+    "url": "generated-site/brands/all/headphones/in-ear/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Portable Speakers\",\"path\":\"Speakers › Portable Speakers\",\"slugPath\":\"speakers/portable-speakers\"}",
+    "type": "Categories",
+    "title": "Portable Speakers",
+    "desc": "Browse Speakers › Portable Speakers",
+    "url": "generated-site/brands/all/speakers/portable-speakers/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Home Speakers\",\"path\":\"Speakers › Home Speakers\",\"slugPath\":\"speakers/home-speakers\"}",
+    "type": "Categories",
+    "title": "Home Speakers",
+    "desc": "Browse Speakers › Home Speakers",
+    "url": "generated-site/brands/all/speakers/home-speakers/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Smartwatches\",\"path\":\"Fitness Trackers › Smartwatches\",\"slugPath\":\"fitness-trackers/smartwatches\"}",
+    "type": "Categories",
+    "title": "Smartwatches",
+    "desc": "Browse Fitness Trackers › Smartwatches",
+    "url": "generated-site/brands/all/fitness-trackers/smartwatches/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Activity Bands\",\"path\":\"Fitness Trackers › Activity Bands\",\"slugPath\":\"fitness-trackers/activity-bands\"}",
+    "type": "Categories",
+    "title": "Activity Bands",
+    "desc": "Browse Fitness Trackers › Activity Bands",
+    "url": "generated-site/brands/all/fitness-trackers/activity-bands/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Cardio\",\"path\":\"Exercise Equipment › Cardio\",\"slugPath\":\"exercise-equipment/cardio\"}",
+    "type": "Categories",
+    "title": "Cardio",
+    "desc": "Browse Exercise Equipment › Cardio",
+    "url": "generated-site/brands/all/exercise-equipment/cardio/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Strength Training\",\"path\":\"Exercise Equipment › Strength Training\",\"slugPath\":\"exercise-equipment/strength-training\"}",
+    "type": "Categories",
+    "title": "Strength Training",
+    "desc": "Browse Exercise Equipment › Strength Training",
+    "url": "generated-site/brands/all/exercise-equipment/strength-training/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Appliances\",\"path\":\"Kitchen › Appliances\",\"slugPath\":\"kitchen/appliances\"}",
+    "type": "Categories",
+    "title": "Appliances",
+    "desc": "Browse Kitchen › Appliances",
+    "url": "generated-site/brands/all/kitchen/appliances/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Cookware\",\"path\":\"Kitchen › Cookware\",\"slugPath\":\"kitchen/cookware\"}",
+    "type": "Categories",
+    "title": "Cookware",
+    "desc": "Browse Kitchen › Cookware",
+    "url": "generated-site/brands/all/kitchen/cookware/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Lighting\",\"path\":\"Living Room › Lighting\",\"slugPath\":\"living-room/lighting\"}",
+    "type": "Categories",
+    "title": "Lighting",
+    "desc": "Browse Living Room › Lighting",
+    "url": "generated-site/brands/all/living-room/lighting/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  },
+  {
+    "id": "cat_{\"name\":\"Decor\",\"path\":\"Living Room › Decor\",\"slugPath\":\"living-room/decor\"}",
+    "type": "Categories",
+    "title": "Decor",
+    "desc": "Browse Living Room › Decor",
+    "url": "generated-site/brands/all/living-room/decor/index.html",
+    "icon": "M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7",
+    "tag": "Category"
+  }
+]

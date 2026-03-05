@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STC - Precision Trading Solutions</title>
+    <meta name="description"
+        content="Subodh Trading Company - Trusted supplier of Chromatography Columns, Consumables, and Certified Reference Materials.">
+
+    <!-- Security: Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https://images.unsplash.com https://via.placeholder.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://www.gstatic.com https://api.emailjs.com; frame-src https://www.google.com;">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/stc-logos/favicon.png">
+
+    <!-- External Libs -->
+    <link rel="stylesheet" href="./css/tailwind.output.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Search root for global-search.js (homepage = root) -->
+    <meta name="site-root" content=".">
+
+    <!-- JSONLD:FAQPage -->
+    <script type="application/ld+json" id="faq-schema">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What products does Subodh Trading Company supply?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Subodh Trading Company (STC) supplies a comprehensive range of laboratory consumables including Chromatography Columns (HPLC, GC, Ion), Lab Equipment (centrifuges, ovens, pH meters), Certified Reference Materials (CRM), Vials & Glassware, Syringe Filters, and Pipetting solutions from leading brands such as Thermo Scientific, LGC Standards, Orochem, Trajan, and SGE."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I request a quote for a product?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You can request a quote directly from any product page by clicking the 'Request Quote' button. Fill in your name, email, and mobile number, then submit. Our team will get back to you within 1 business day with pricing and availability details."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which brands does STC distribute in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "STC is an authorized distribution partner for Thermo Scientific, LGC Standards (VCERT), Orochem Technologies, Trajan Scientific, SGE Analytical, Aczet, Athena, Axibio, Cole-Parmer, and Lab India, among others."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the minimum order quantity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Minimum order quantities vary by product and brand. Please use the 'Request Quote' feature on any product page or contact us at sales@subodhtrading.com for specific MOQ details for your required item."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does STC provide technical support for the instruments they sell?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. STC offers technical consultancy, on-site training (LCMS, GCMS), and responsive after-sales support across India. Our team comprises trained application scientists who can assist with instrument setup, method development, and troubleshooting."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is Subodh Trading Company located?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our registered office is at Flat No. C/6, 'Moraya Emerald', Pune – 411041, Maharashtra, India. You can reach us at +91 7767922117 or +91 7767922118, or by email at sales@subodhtrading.com."
+        }
+      }
+    ]
+  }
+  </script>
+    <!-- /JSONLD:FAQPage -->
+
+    <!-- Dynamic FAQ Schema -->
+    <script type="application/ld+json" id="faq-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What products does Subodh Trading Company supply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Subodh Trading Company (STC) supplies a comprehensive range of laboratory consumables including Chromatography Columns (HPLC, GC, Ion), Lab Equipment (centrifuges, ovens, pH meters), Certified Reference Materials (CRM), Vials & Glassware, Syringe Filters, and Pipetting solutions from leading brands such as Thermo Scientific, LGC Standards, Orochem, Trajan, and SGE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I request a quote for a product?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can request a quote directly from any product page by clicking the 'Request Quote' button. Fill in your name, email, and mobile number, then submit. Our team will get back to you within 1 business day with pricing and availability details."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which brands does STC distribute in India?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "STC is an authorized distribution partner for Thermo Scientific, LGC Standards (VCERT), Orochem Technologies, Trajan Scientific, SGE Analytical, Aczet, Athena, Axibio, Cole-Parmer, and Lab India, among others."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the minimum order quantity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Minimum order quantities vary by product and brand. Please use the 'Request Quote' feature on any product page or contact us at sales@subodhtrading.com for specific MOQ details for your required item."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does STC provide technical support for the instruments they sell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. STC offers technical consultancy, on-site training (LCMS, GCMS), and responsive after-sales support across India. Our team comprises trained application scientists who can assist with instrument setup, method development, and troubleshooting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Subodh Trading Company located?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our registered office is at Flat No. C/6, 'Moraya Emerald', Pune – 411041, Maharashtra, India. You can reach us at +91 7767922117 or +91 7767922118, or by email at sales@subodhtrading.com."
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="min-h-screen">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Circular Scroll Progress (Bottom Left) - Hidden on Mobile -->
+    <div
+        class="progress-wrap hidden md:block fixed bottom-8 left-8 h-[46px] w-[46px] cursor-pointer z-[100] rounded-full opacity-0 invisible transition-all duration-200 active-progress hover:scale-110">
+        <svg class="progress-circle svg-content absolute inset-0" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+                class="fill-none stroke-black stroke-[4] box-border transition-all duration-200" />
+        </svg>
+        <span class="progress-text text-[10px] font-bold text-black relative z-10" id="scroll-percentage">0%</span>
+    </div>
+
+    <!-- COMPONENT: HEADER -->
+    <header
+        class="fixed w-full top-0 z-50 px-6 py-4 md:px-12 flex items-center justify-between h-16 transition-colors duration-300"
+        id="main-header">
+        <!-- Logo -->
+        <div class="flex items-center gap-2 flex-shrink-0">
+            <a href="./index.html"><img src="./assets/stc-logos/logo.png" alt="Subodh Trading Company Logo" height="100"
+                    width="100"></a>
+        </div>
+
+        <!-- Desktop Nav -->
+        <nav class="desktop-nav hidden md:flex items-center gap-10 h-full mx-auto">
+            <a href="./index.html#hero-section" class="nav-link">Home</a>
+            <div class="group h-full flex items-center relative">
+                <a href="./generated-site/products.html" class="nav-link">
+                    Products <i
+                        class="fas fa-chevron-down text-[8px] opacity-40 transition-transform group-hover:rotate-180"></i>
+                </a>
+                <div class="mega-menu">
+                    <div class="max-w-7xl mx-auto px-12 py-12 grid grid-cols-4 gap-12 text-black">
+                        <div>
+                            <h4 class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 mb-6">
+                                Chromatography
+                            </h4>
+                            <ul class="space-y-4">
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">HPLC
+                                        Columns</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">GC Columns</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">Ion
+                                        Columns</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">SPE
+                                        Cartridges</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 mb-6">Reference
+                                Materials</h4>
+                            <ul class="space-y-4">
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">CRM
+                                        Standards</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">LGC
+                                        Standards</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">Proficiency
+                                        Testing</a></li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">ISO
+                                        Calibrators</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 mb-6">Lab
+                                Equipment
+                            </h4>
+                            <ul class="space-y-4">
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">Centrifuges</a>
+                                </li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">Ovens &amp;
+                                        Furnaces</a></li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">pH &amp;
+                                        Balances</a></li>
+                                <li><a href="./generated-site/products.html"
+                                        class="text-sm font-medium hover:text-gray-500 transition-colors">Vials &amp;
+                                        Glassware</a></li>
+                            </ul>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-lg">
+                            <h4 class="text-xs font-bold mb-3">Quick Search</h4>
+                            <p class="text-xs text-gray-500 mb-4 font-light">Search across 500+ lab products from 10+
+                                premium brands.</p>
+                            <a href="./generated-site/products.html"
+                                class="text-[10px] font-bold uppercase tracking-widest text-black flex items-center gap-2 hover:gap-3 transition-all">Browse
+                                All
+                                <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="group h-full flex items-center relative">
+                <a href="./index.html#training-events" class="nav-link">
+                    Training &amp; Events <i
+                        class="fas fa-chevron-down text-[8px] opacity-40 transition-transform group-hover:rotate-180"></i>
+                </a>
+                <div class="dropdown-menu">
+                    <a href="./pages/consultancy.html" class="dropdown-item">Consultancy Services</a>
+                    <a href="./pages/lcms.html" class="dropdown-item">LCMS Training</a>
+                    <a href="./pages/gcms.html" class="dropdown-item">GCMS Training</a>
+                </div>
+            </div>
+            <a href="./pages/resources.html" class="nav-link">Resources</a>
+            <a href="./pages/blog.html" class="nav-link">Blog</a>
+            <a href="./index.html#about" class="nav-link">About</a>
+        </nav>
+
+        <!-- Right: Cart + CTA + Hamburger -->
+        <div class="flex items-center gap-3 relative">
+
+            <!-- Global Search Toggle -->
+            <button id="header-search-btn"
+                class="w-[36px] h-[36px] flex items-center justify-center rounded-full hover:bg-black/5 transition-colors text-sm text-gray-800"
+                aria-label="Open search">
+                <i class="fas fa-search"></i>
+            </button>
+
+            <!-- Cart Icon -->
+            <button class="header-cart-btn" id="header-cart-btn" aria-label="Open quote cart" title="Quote Cart">
+                <i class="fas fa-clipboard-list"></i>
+                <span class="header-cart-badge" id="header-cart-badge" style="display:none">0</span>
+            </button>
+
+            <!-- CTA -->
+            <a href="./index.html#support-section"
+                class="hidden md:block bg-black text-white px-7 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider hover:bg-gray-800 transition-all"
+                data-magnetic>Contact</a>
+
+            <!-- Hamburger -->
+            <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1.5 p-2 z-50 relative">
+                <span class="w-6 h-0.5 bg-black transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-black transition-all duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="mobile-menu-overlay">
+        <nav class="flex flex-col">
+            <a href="./index.html" class="mobile-nav-link">Home</a>
+
+            <div class="mobile-nav-group">
+                <button class="mobile-nav-link w-full text-left" onclick="toggleMobileSubmenu('mobile-products')">
+                    Products <i class="fas fa-chevron-down text-xs"></i>
+                </button>
+                <div id="mobile-products" class="mobile-submenu">
+                    <a href="./generated-site/products.html">All Products</a>
+                    <a href="./generated-site/products.html">Chromatography</a>
+                    <a href="./generated-site/products.html">Reference Materials</a>
+                    <a href="./generated-site/products.html">Lab Equipment</a>
+                </div>
+            </div>
+
+            <div class="mobile-nav-group">
+                <button class="mobile-nav-link w-full text-left" onclick="toggleMobileSubmenu('mobile-training')">
+                    Training &amp; Events <i class="fas fa-chevron-down text-xs"></i>
+                </button>
+                <div id="mobile-training" class="mobile-submenu">
+                    <a href="./pages/consultancy.html">Consultancy Services</a>
+                    <a href="./pages/lcms.html">LCMS Training</a>
+                    <a href="./pages/gcms.html">GCMS Training</a>
+                </div>
+            </div>
+
+            <a href="./pages/resources.html" class="mobile-nav-link">Resources</a>
+            <a href="./pages/blog.html" class="mobile-nav-link">Blog</a>
+            <a href="./index.html#about" class="mobile-nav-link">About</a>
+            <a href="./index.html#support-section" class="mobile-nav-link">Contact Support</a>
+        </nav>
+    </div>
+
+    <!-- Global Search Modal Overlay (Command Palette) -->
+    <div class="cmdk-overlay" id="cmdk-overlay">
+        <div class="cmdk-modal" id="cmdk-modal">
+            <!-- Input Header -->
+            <div class="cmdk-header">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input type="text" class="cmdk-input" id="global-search-input"
+                    placeholder="Search pages, products, services..." autocomplete="off" spellcheck="false" autofocus>
+                <button id="closeSearchModal" class="cmdk-close-btn" aria-label="Close search dialog"
+                    style="background:transparent;border:none;color:var(--text-secondary);cursor:pointer;padding:4px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M18 6L6 18M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Body Split Panel -->
+            <div class="cmdk-body">
+                <!-- Sidebar Filters -->
+                <div class="cmdk-sidebar" id="cmdk-sidebar">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Results Pane -->
+                <div class="cmdk-results" id="search-dropdown">
+                    <!-- Initial State -->
+                    <div class="cmdk-initial" id="cmdk-initial">
+                        <h4>Quick Searches</h4>
+                        <div class="hint-chips">
+                            <button class="hint-chip" data-query="Services">Services</button>
+                            <button class="hint-chip" data-query="Products">Products</button>
+                            <button class="hint-chip" data-query="Contact">Contact</button>
+                        </div>
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="cmdk-empty" id="cmdk-empty" style="display: none;">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                            <path d="M11 8v2"></path>
+                            <path d="M11 14h.01"></path>
+                        </svg>
+                        <p>No results found.</p>
+                        <p style="font-size: 13px; margin-top: 6px;">Try searching for a different keyword or category.
+                        </p>
+                    </div>
+
+                    <!-- Dynamic Results -->
+                    <div id="cmdk-hits"></div>
+                </div>
+            </div>
+
+            <!-- Footer Shortcuts -->
+            <div class="cmdk-footer">
+                <div class="shortcut-group">
+                    <span class="shortcut-key">↑</span>
+                    <span class="shortcut-key">↓</span>
+                    <span>Navigate</span>
+                </div>
+                <div class="shortcut-group">
+                    <span class="shortcut-key">↵</span>
+                    <span>Open</span>
+                </div>
+                <div class="shortcut-group">
+                    <span class="shortcut-key">Tab</span>
+                    <span>Filter</span>
+                </div>
+                <div class="shortcut-group" style="margin-left: auto;">
+                    <span class="shortcut-key">Esc</span>
+                    <span>Close</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="stc-cart-fab">
+        <button id="stc-cart-btn" aria-label="Open quote cart">
+            <i class="fas fa-clipboard-list"></i>
+            <span id="stc-cart-badge" class="stc-cart-badge" style="display:none">0</span>
+        </button>
+    </div>
+    <div id="stc-cart-modal">
+        <div class="stc-cart-backdrop"></div>
+        <div class="stc-cart-panel" data-lenis-prevent>
+            <div class="stc-cart-header">
+                <div>
+                    <h2 class="stc-cart-title">Quote Cart</h2>
+                    <p class="stc-cart-subtitle" id="stc-cart-count-label">0 items selected</p>
+                </div>
+                <button class="stc-cart-close" aria-label="Close cart">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="stc-cart-empty" id="stc-cart-empty" style="display:none">
+                <div class="stc-cart-empty-icon"><i class="fas fa-clipboard"></i></div>
+                <p class="stc-cart-empty-title">Your cart is empty</p>
+                <p class="stc-cart-empty-sub">Browse products and click <strong>"Add to Quote Cart"</strong> to build
+                    your
+                    list.</p>
+            </div>
+            <div class="stc-cart-items" id="stc-cart-items"></div>
+            <div class="stc-cart-form-wrap" id="stc-cart-form-wrap" style="display:none">
+                <div class="stc-cart-divider"></div>
+                <h3 class="stc-cart-form-title">Your Details</h3>
+                <div class="stc-cart-form-row">
+                    <div class="stc-cart-field">
+                        <label for="cart-name">Full Name <span>*</span></label>
+                        <input id="cart-name" type="text" placeholder="Your name" autocomplete="name">
+                        <span class="stc-field-err" id="err-cart-name" style="display:none"></span>
+                    </div>
+                    <div class="stc-cart-field">
+                        <label for="cart-mobile">Phone <span>*</span></label>
+                        <input id="cart-mobile" type="tel" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+                        <span class="stc-field-err" id="err-cart-mobile" style="display:none"></span>
+                    </div>
+                </div>
+                <div class="stc-cart-field">
+                    <label for="cart-email">Email <span>*</span></label>
+                    <input id="cart-email" type="email" placeholder="your@email.com" autocomplete="email">
+                    <span class="stc-field-err" id="err-cart-email" style="display:none"></span>
+                </div>
+                <div class="stc-cart-field">
+                    <label for="cart-company">Company / Institution</label>
+                    <input id="cart-company" type="text" placeholder="Organisation name" autocomplete="organization">
+                </div>
+                <div class="stc-cart-field">
+                    <label for="cart-message">Additional Notes</label>
+                    <textarea id="cart-message" rows="3"
+                        placeholder="Quantities, specifications, or any questions…"></textarea>
+                </div>
+                <div class="stc-cart-consent" id="stc-cart-consent-wrap">
+                    <input type="checkbox" id="cart-consent">
+                    <label for="cart-consent">I agree to the <a href="/pages/privacy.html" target="_blank"
+                            rel="noopener">Privacy Policy</a> and <a href="/pages/terms.html" target="_blank"
+                            rel="noopener">Terms</a>.<span>*</span></label>
+                </div>
+                <span class="stc-field-err" id="err-cart-consent" style="display:none">You must agree before
+                    submitting.</span>
+                <div class="stc-cart-alert" id="stc-cart-alert" style="display:none"></div>
+                <button class="stc-cart-submit" id="stc-cart-submit-btn">
+                    <i class="fas fa-paper-plane"></i>&nbsp; Submit Inquiry
+                </button>
+            </div>
+            <div class="stc-cart-success" id="stc-cart-success" style="display:none">
+                <div class="stc-cart-success-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>Thank You!</h3>
+                <p>Your inquiry for <strong id="stc-success-count">0</strong> product(s) has been submitted.<br>Our team
+                    will contact you within 1 business day.</p>
+                <button id="stc-cart-done-btn">Done</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
+    <script src="./js/global-search.js"></script>
+    <script type="module" src="./js/cart-logic.js"></script>
+    <!-- /COMPONENT: HEADER -->
+
+
+    <!-- ============================================================
+       SECTION 1: Hero — Canvas Background + Animated Headline
+  ============================================================ -->
+    <div class="relative overflow-hidden" id="hero-section">
+        <div class="hero-bg">
+            <canvas id="bg-canvas"></canvas>
+        </div>
+
+        <section class="relative z-10 pt-32 pb-16 px-6 md:pt-48 md:pb-24 md:px-12 lg:px-24">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-5xl mb-12 md:mb-24">
+                    <h1 class="text-4xl md:text-7xl lg:text-8xl font-medium leading-[1.1] md:leading-[1.05] tracking-tight text-white reveal-text"
+                        data-reveal="up">Precision Health Through AI-Powered Insights</h1>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-12 max-w-5xl">
+                    <div class="glass-card reveal-card" data-reveal="up" style="transition-delay: 0.1s;">
+                        <p class="text-lg md:text-xl text-gray-300 leading-relaxed font-light">Unlock the power of
+                            precision
+                            medicine with STC, a comprehensive platform integrating genomics and advanced analytics.</p>
+                    </div>
+                    <div class="glass-card reveal-card" data-reveal="up" style="transition-delay: 0.2s;">
+                        <p class="text-lg md:text-xl text-gray-300 leading-relaxed font-light">Discover a new era of
+                            healthcare
+                            harnessing cutting-edge AI, microbiome analysis, and real-time monitoring.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- ============================================================
+       SECTION 2: Partners Carousel
+  ============================================================ -->
+    <section id="partner-section"
+        class="section-light py-12 md:py-16 border-b border-gray-100 js-light-section overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 mb-10">
+            <div class="flex items-center gap-3">
+                <span class="text-sm font-bold text-black tracking-wide">Official Distribution Partner</span>
+            </div>
+        </div>
+        <div class="relative flex overflow-hidden">
+            <div class="client-marquee">
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-thermo.png" alt="Thermo Scientific Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-aczet.png" alt="Aczet Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-athena.png" alt="Athena Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-axibio.png" alt="Axibio Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-coleparmer.png" alt="Cole Parmer Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-labindia.png" alt="Lab India Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-lgcstd.png" alt="LGC Standards Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-orochem.png" alt="Orochem Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-trajan.png" alt="Trajan Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-sge.png" alt="SGE Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-vcert.png" alt="V-Cert Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <!-- Duplicates for seamless marquee loop -->
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-thermo.png" alt="Thermo Scientific Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-aczet.png" alt="Aczet Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-athena.png" alt="Athena Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-axibio.png" alt="Axibio Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-coleparmer.png" alt="Cole Parmer Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-labindia.png" alt="Lab India Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-lgcstd.png" alt="LGC Standards Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-orochem.png" alt="Orochem Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-trajan.png" alt="Trajan Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-sge.png" alt="SGE Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+                <div class="flex items-center justify-center w-[200px] md:w-[320px] px-6 md:px-10"><img
+                        src="assets/stc-logos-carousal/carousel-ad-vcert.png" alt="V-Cert Logo"
+                        class="h-8 md:h-12 w-auto object-contain"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 3: Products Grid
+  ============================================================ -->
+    <section id="our-products"
+        class="section-light py-20 md:py-32 px-6 md:px-12 lg:px-24 bg-[#fcfcfc] js-light-section">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-3 mb-8 reveal-text" data-reveal="up">
+                <span class="text-sm font-bold uppercase tracking-widest text-black">Our Products</span>
+            </div>
+            <div class="mb-12 md:mb-20">
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight text-black reveal-text" data-reveal="up">
+                    Precision Solutions for BioScience Industry</h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-column.png" alt="Thermo HPLC Column"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Thermo HPLC Column</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Pathology analysis and automated
+                            screening.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.1s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-vials.png" alt="Vials & Glassware"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Vials &amp; Glassware</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Translating sequencing data to
+                            actionable reports.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.2s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-buffers.png" alt="Gradient Buffers"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Gradient Buffers</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Personalized nutritional and
+                            therapeutic insights.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.3s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600"
+                            alt="Population Insights" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Population Insights</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Predictive modeling for global
+                            health trends.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-trajan-sge.png" alt="SGE Products"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">SGE Products</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Cloud laboratory system for secure
+                            sample tracking.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.1s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-analytical-balance.png" alt="Analytical Balance"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Analytical Balance</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Medical device connectivity for
+                            monitoring.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.2s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-syringe-filter.png" alt="Syringe Filter"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Syringe Filter</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Targeted tumor analysis and mutation
+                            mapping.</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-reveal="up" style="transition-delay: 0.3s;">
+                    <div class="product-image-container aspect-square bg-gray-50 overflow-hidden rounded-t-xl">
+                        <img src="assets/stc-showcase/showcase-accustandard.png" alt="Wellness Optimizer"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-black mb-3">Wellness Optimizer</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed font-light">Biometric feedback loops for health
+                            longevity.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="flex justify-center" data-reveal="up">
+                <a href="generated-site/products.html">
+                    <button
+                        class="px-12 py-5 border border-black text-black font-bold text-xs tracking-[0.2em] uppercase rounded-full hover:bg-black hover:text-white transition-all"
+                        data-magnetic>View All Products</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 4: About
+  ============================================================ -->
+    <section id="about" class="section-light py-20 md:py-32 px-6 md:px-12 lg:px-24 js-light-section">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex items-center gap-3 mb-8 reveal-text" data-reveal="up">
+                <span class="text-sm font-bold uppercase tracking-widest text-black">About Us</span>
+            </div>
+            <div class="max-w-5xl">
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.1] mb-12 md:mb-16 text-black reveal-text"
+                    data-reveal="up">Bridging the gap between biological complexity and clinical action.</h2>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 lg:gap-24 max-w-5xl md:ml-auto">
+                <div class="flex flex-col gap-6 md:gap-8 reveal-text" data-reveal="up" style="transition-delay: 0.2s;">
+                    <p class="text-lg text-gray-600 leading-relaxed font-light">Established in 2006, <strong>Subodh
+                            Trading
+                            Company</strong> has steadily grown into a trusted name in the analytical and life sciences
+                        industry.
+                        Our growth is driven by a strong focus on product quality, competitive pricing, and reliable
+                        customer support.</p>
+                    <p class="text-lg text-gray-600 leading-relaxed font-light">We trade in <strong>Chromatography
+                            Columns
+                            and Consumables</strong>, along with a comprehensive range of Certified Reference Materials
+                        (CRM). By
+                        continuously adopting newer technologies and expanding our product portfolio, we help
+                        laboratories and
+                        industries achieve accurate and consistent results.</p>
+                </div>
+                <div class="flex flex-col gap-6 md:gap-8 reveal-text" data-reveal="up" style="transition-delay: 0.4s;">
+                    <p class="text-lg text-gray-600 leading-relaxed font-light">Subodh Trading Company is a recognized
+                        supplier of the THERMO's range of Chromatography Columns and Consumables, as well as
+                        high-quality
+                        Certified Reference Materials. Our diversified product line enables us to offer complete,
+                        one-stop
+                        solutions tailored to our customers' analytical requirements.</p>
+                    <p class="text-lg text-gray-600 leading-relaxed font-light">Supported by teams across India, we
+                        focus on
+                        responsive service, prompt assistance, technical clarity, and dependable long-term
+                        collaboration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 5: Support / Contact
+  ============================================================ -->
+    <section id="support-section" class="section-light py-20 md:py-32 js-light-section border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24">
+            <div class="mb-12 md:mb-16">
+                <div class="flex items-center gap-3 mb-6 reveal-text" data-reveal="up">
+                    <span class="text-sm font-bold uppercase tracking-widest text-black">Contact Support</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight text-black reveal-text" data-reveal="up">
+                    How can we help you today?</h2>
+            </div>
+            <div class="flex flex-col md:flex-row gap-12 lg:gap-32">
+                <div class="md:w-1/3" data-reveal="up">
+                    <div class="text-sm text-gray-600">
+                        <h5 class="font-bold text-black mb-4 uppercase tracking-tight text-xs">Registered Office</h5>
+                        <address class="not-italic text-base mb-8">Flat no. C/6, "Moraya Emerald", Pune - 411041
+                        </address>
+                        <h5 class="font-bold text-black mb-4 uppercase tracking-tight text-xs">Contact</h5>
+                        <p class="text-base mb-4"><a href="tel:+917767922117">+91 7767922117</a></p>
+                        <p class="text-base mb-4"><a href="tel:+917767922118">+91 7767922118</a></p>
+                        <p class="text-base mb-4"><a href="mailto:sales@subodhtrading.com">sales@subodhtrading.com</a>
+                        </p>
+                        <div class="w-full rounded-xl overflow-hidden mt-6 shadow-sm border border-gray-100">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.7688517283523!2d73.81432737523505!3d18.448801282630885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2956e4d6462a5%3A0xfaa7ed38300b82e1!2sSUBODH%20TRADING%20COMPANY!5e0!3m2!1sen!2sin!4v1769586976205!5m2!1sen!2sin"
+                                width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-2/3">
+                    <form id="contactForm" class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-6" novalidate>
+                        <div class="form-group">
+                            <span class="form-label">Full Name <span class="req">*</span></span>
+                            <input type="text" name="name" id="userName" class="form-input"
+                                placeholder="Enter your name" required autocomplete="name">
+                            <span class="field-error" id="err-userName">Please enter your full name.</span>
+                        </div>
+                        <div class="form-group">
+                            <span class="form-label">Company Name <span class="req">*</span></span>
+                            <input type="text" name="company" id="userCompany" class="form-input"
+                                placeholder="Organization name" required autocomplete="organization">
+                            <span class="field-error" id="err-userCompany">Please enter your company /
+                                organization.</span>
+                        </div>
+                        <div class="form-group">
+                            <span class="form-label">Email Address <span class="req">*</span></span>
+                            <input type="email" name="email" id="userEmail" class="form-input"
+                                placeholder="your@email.com" required autocomplete="email">
+                            <span class="field-error" id="err-userEmail">Please enter a valid email address.</span>
+                        </div>
+                        <div class="form-group">
+                            <span class="form-label">Phone Number <span class="req">*</span></span>
+                            <input type="tel" name="phone" id="userPhone" class="form-input"
+                                placeholder="+91 XXXXX XXXXX" required autocomplete="tel">
+                            <span class="field-error" id="err-userPhone">Enter a valid phone number (10–20
+                                digits).</span>
+                        </div>
+                        <div class="md:col-span-2 form-group">
+                            <span class="form-label">How Can We Help <span class="req">*</span></span>
+                            <textarea name="message" id="userMessage" class="form-input"
+                                placeholder="How can STC support your goals?" required></textarea>
+                            <span class="field-error" id="err-userMessage">Please enter your message.</span>
+                        </div>
+                        <div class="md:col-span-2">
+                            <div class="consent-group" id="consent-group-contact">
+                                <input type="checkbox" id="contactConsent" class="consent-checkbox">
+                                <label for="contactConsent" class="consent-label">
+                                    I have read and agree to the
+                                    <a href="./pages/privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and
+                                    <a href="./pages/terms.html" target="_blank" rel="noopener">Terms &amp;
+                                        Conditions</a>.
+                                    <span class="req">*</span>
+                                </label>
+                            </div>
+                            <p class="consent-error" id="err-contactConsent">You must agree before submitting.</p>
+                            <div id="contactFormAlert" class="form-alert mb-4" role="alert"></div>
+                            <button type="submit" id="submitBtn"
+                                class="bg-black text-white px-12 py-4 rounded-full font-bold text-xs tracking-widest uppercase hover:bg-gray-800 transition-all flex items-center gap-2"
+                                data-magnetic>
+                                <span id="btnText">Send Message</span>
+                                <i id="btnIcon" class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 6: FAQ
+  ============================================================ -->
+    <section id="faq"
+        class="section-light py-20 md:py-32 px-6 md:px-12 lg:px-24 bg-white js-light-section border-t border-gray-100">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-12 lg:gap-32">
+            <div class="md:w-1/3" data-reveal="up">
+                <div class="flex items-center gap-2 mb-8">
+                    <span class="text-sm font-bold uppercase tracking-widest text-black">FAQ</span>
+                </div>
+                <h2 class="text-3xl md:text-5xl lg:text-6xl font-medium tracking-tight text-black mb-8 leading-[1.1]">
+                    Your Questions, Answered</h2>
+            </div>
+            <div class="md:w-2/3" data-reveal="up" style="transition-delay: 0.2s;">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">Do you integrate with specific EMR or LIMS systems?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">Yes, STC is built on an API-first architecture. We support HL7 and FHIR,
+                            allowing
+                            integration with major vendors including Epic, Cerner, and LabWare.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">Is there a minimum data volume required for population analysis?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">Our algorithms utilize synthetic data augmentation to help smaller
+                            clinical centers
+                            benefit from population health analytics with as few as 500 patient profiles.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">How do you ensure data privacy and security?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">We employ end-to-end encryption for all data in transit and at rest. Our
+                            platform
+                            is fully HIPAA and GDPR compliant, with regular third-party security audits.</div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">What training do you provide for clinical staff?
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">We offer comprehensive on-site and remote training programs, including
+                            hands-on
+                            workshops for lab technicians and specialized seminars for physicians on interpreting
+                            AI-driven reports.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 7: Gallery Marquee
+  ============================================================ -->
+    <section id="success-gallery"
+        class="section-light py-16 md:py-24 bg-white js-light-section border-t border-gray-50">
+        <div class="gallery-container">
+            <div class="gallery-marquee">
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-furniture.jpg" alt="Lab Furniture"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-ion-chromatography.webp" alt="Ion Chromatography"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-machine.jpeg" alt="Lab Machine"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-lcms.png" alt="LCMS System"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-hplc.jpg" alt="HPLC" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-gc.png" alt="Gas Chromatography"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-spe-cartridge.jpg" alt="SPE Cartridge"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-waterpurification.webp" alt="Water Purification"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-orochem-flash.webp" alt="Orochem Flash"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <!-- Duplicates for seamless loop -->
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-furniture.jpg" alt="Lab Furniture"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <div class="relative h-[320px] bg-gray-50 overflow-hidden rounded-xl shadow-sm">
+                        <img src="assets/stc-gallery/gallery-ion-chromatography.webp" alt="Ion Chromatography"
+                            class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       SECTION 8: CTA
+  ============================================================ -->
+    <section class="py-20 bg-white border-t border-gray-200">
+        <div
+            class="max-w-7xl mx-auto px-6 md:px-12 lg:px-24 flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="md:w-2/3 text-left">
+                <h2 class="text-3xl md:text-4xl font-bold text-black mb-4">Ready to Transform Your Lab?</h2>
+                <p class="text-lg text-gray-600 max-w-2xl">Explore our comprehensive resources to see how STC can
+                    elevate
+                    your research and diagnostics.</p>
+            </div>
+            <div class="md:w-auto">
+                <a href="pages/resources.html"
+                    class="inline-flex h-12 items-center justify-center rounded-full bg-black px-8 text-sm font-bold text-white border-2 border-black transition-all hover:bg-blue-600 hover:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:ring-offset-2">
+                    View Resources
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ============================================================
+       COMPONENT: FOOTER
+  ============================================================ -->
+    <!-- COMPONENT: FOOTER -->
+    <footer class="bg-[#050708] text-white pt-20 pb-10 md:pt-32 md:pb-16 px-6 md:px-12 lg:px-24 js-dark-section">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16 md:mb-32">
+                <div class="md:col-span-12 lg:col-span-4">
+                    <div class="mb-8"><img src="./assets/stc-logos/logo.png" loading="lazy"
+                            alt="Subodh Trading Company Logo" height="150" width="150"></div>
+                    <p class="text-lg text-gray-500 leading-relaxed font-light mb-10 max-w-sm">Advancing the science of
+                        precision health through deep learning architectures and multi-omic integration.</p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all"
+                            data-magnetic><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all"
+                            data-magnetic><i class="fab fa-twitter"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white hover:text-black transition-all"
+                            data-magnetic><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <!-- Links -->
+                <div class="md:col-span-4 lg:col-span-2">
+                    <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-gray-600 mb-8">Genomic</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">NGS Pipeline Pro</a></li>
+                        <li><a href="#" class="footer-link">Variant Call Analyzer</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-4 lg:col-span-2">
+                    <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-gray-600 mb-8">Diagnostics</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">PathoNet Engine</a></li>
+                        <li><a href="#" class="footer-link">Radiology AI Core</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-4 lg:col-span-2">
+                    <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-gray-600 mb-8">Clinical</h4>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">LIMS Integrator</a></li>
+                        <li><a href="#" class="footer-link">Patient Sync Cloud</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-12 lg:col-span-2">
+                    <h4 class="text-[10px] font-black uppercase tracking-[0.3em] text-gray-600 mb-8">Corporate</h4>
+                    <ul class="space-y-4">
+                        <li><a href="./index.html#about" class="footer-link">Our Story</a></li>
+                        <li><a href="./index.html#faq" class="footer-link">FAQ</a></li>
+                        <li><a href="./index.html#support-section" class="footer-link">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-8 md:pt-12 border-t border-white/5 gap-6 md:gap-8">
+                <p class="text-[10px] text-gray-600 uppercase tracking-widest font-bold text-center md:text-left">&copy;
+                    2024 Subodh Trading Corporation. All Rights Reserved.</p>
+                <p class="text-[10px] text-gray-600 uppercase tracking-widest font-bold text-center md:text-right">Made
+                    with Precision in Pune</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- COOKIE CONSENT BANNER -->
+    <div id="cookie-banner"
+        class="fixed bottom-6 right-6 max-w-[340px] bg-black border border-gray-800 p-6 rounded-2xl z-50 transform translate-y-8 opacity-0 transition-all duration-500 flex flex-col gap-4 shadow-2xl">
+        <div>
+            <h4 class="text-white font-bold text-xs uppercase tracking-widest mb-2">Cookie Consent</h4>
+            <p class="text-gray-400 text-xs leading-relaxed">
+                We use cookies to enhance your browsing experience and analyze our traffic. By clicking "Accept",
+                you consent to our use of cookies.
+            </p>
+        </div>
+        <div class="flex items-center gap-3">
+            <button id="cookie-decline"
+                class="flex-1 py-2 text-[10px] font-bold uppercase tracking-widest text-gray-400 hover:text-white border border-gray-800 hover:border-gray-600 rounded-lg transition-colors">Decline</button>
+            <button id="cookie-accept"
+                class="flex-1 py-2 bg-white text-black text-[10px] font-bold uppercase tracking-widest hover:bg-gray-200 transition-colors rounded-lg text-center">Accept</button>
+        </div>
+    </div>
+    <script src="./js/cookies.js"></script>
+    <!-- /COMPONENT: FOOTER -->
+    <!-- /COMPONENT: FOOTER -->
+
+
+    <!-- Social Sidebar — global-dock with hero-aware opacity transition -->
+    <aside class="social-sidebar is-dark global-dock opacity-0 md:opacity-100 transition-opacity">
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:sales@subodhtrading.com" class="social-link"><i class="fas fa-envelope"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+    </aside>
+
+
+    <!-- Validation Modal Popup -->
+    <div id="validation-modal"
+        class="fixed inset-0 z-[100] flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <div id="modal-backdrop" class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+        <div id="modal-content"
+            class="relative bg-white rounded-2xl shadow-2xl max-w-md w-full mx-4 transform scale-95 transition-transform duration-300">
+            <div class="flex items-center justify-center pt-8 pb-4">
+                <div id="modal-icon-wrapper" class="w-16 h-16 rounded-full flex items-center justify-center">
+                    <i id="modal-icon" class="fas fa-exclamation-circle text-3xl"></i>
+                </div>
+            </div>
+            <div class="px-8 pb-6 text-center">
+                <h3 id="modal-title" class="text-xl font-bold text-gray-900 mb-2">Invalid Data</h3>
+                <p id="modal-message" class="text-gray-600 text-sm leading-relaxed"></p>
+            </div>
+            <div class="px-8 pb-8">
+                <button id="modal-close-btn"
+                    class="w-full bg-black text-white py-3 rounded-full font-bold text-xs uppercase tracking-wider hover:bg-gray-800 transition-all">
+                    Got it
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Notification Toast -->
+    <div id="notification-box"
+        class="fixed bottom-6 right-6 bg-black text-white px-6 py-4 rounded-xl shadow-xl transform translate-y-24 transition-transform duration-300 z-50 flex items-center gap-3">
+        <i class="fas fa-check-circle text-green-400"></i>
+        <span class="text-sm font-medium">Message sent successfully!</span>
+    </div>
+
+
+    <!-- ============================================================
+       EXTERNAL JS MODULES
+  ============================================================ -->
+    <script src="js/animations.js"></script>
+    <script src="js/ui-interactions.js"></script>
+    <script type="module" src="js/contact-form.js"></script>
+    <script src="js/fuse.min.js"></script>
+    <script src="js/cart-logic.js" type="module"></script>
+    <script src="js/global-search.js" type="module"></script>
+
+</body>
+
+</html>
